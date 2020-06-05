@@ -7,7 +7,7 @@ other args from CreateDynamicPickup
 
 Example:
 
-`new PolicePickup;
+``new PolicePickup;
 OnGamemodeInit() {
 	PolicePickup = PickupCreate("dynPoliceDetective", 19197, 23, 2545.0198, -2114.5449, 11.0047, 0);
 	PickupSetAntiFlood(PolicePickup, 10);
@@ -17,7 +17,7 @@ OnGamemodeInit() {
 
 Pickup:dynPoliceDetective(playerid, pickupid) { // указывать Pickup: обязательно
 	return 1;
-}`
+}``
 
 
 ### ``
